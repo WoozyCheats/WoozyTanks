@@ -61,3 +61,7 @@ Download Woozy Tanks for Windows from the [Releases](https://github.com/WoozyChe
 - [YouTube Channel](https://www.youtube.com/@Hi_Hi_Cyclone)
 - [Windows Downloads](https://github.com/WoozyCheats/WoozyTanks/releases)
 - [GitHub Organization](https://github.com/WoozyCheats/)
+
+## Keywords
+
+Tanki Online, Tanki Online Cheats, Tanki Hacks, Tanki Online Hacks, Tanki Online Userscripts, Tanki Online Modifications, Tanki Online Aimbot, Tanki Online Anti-Aim, Tanki Online No Reload, WoozyCheats, Woozy Tanks, Cyclone, 3DТанки, 3D Tanks Cheats.
